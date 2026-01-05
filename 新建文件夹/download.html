@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>下载表格文件</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background-color: #f9f9f9;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+        .download-btn {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 15px;
+            text-decoration: none;
+            border-radius: 5px;
+            display: inline-block;
+        }
+        .download-btn:hover {
+            background-color: #45a049;
+        }
+        .note {
+            background-color: #fffde7;
+            padding: 15px;
+            border-left: 4px solid #ffc107;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📥 表格文件下载中心</h1>
+        
+        <p>欢迎使用！请点击下方链接下载您需要的文件：</p>
+        
+        <table>
+            <tr>
+                <th>文件名</th>
+                <th>文件类型</th>
+                <th>操作</th>
+            </tr>
+            <!-- 修改这里的文件信息 -->
+            <tr>
+                <td>数据表格</td>
+                <td>Excel 文件 (.xlsx)</td>
+                <td><a href="text.pdf" download class="download-btn">下载</a></td>
+            </tr>
+            <!-- 可以添加更多行 -->
+        </table>
+        
+        <div class="note">
+            <strong>使用说明：</strong>
+            <ul>
+                <li>点击"下载"按钮即可下载文件</li>
+                <li>文件会自动保存到您的"下载"文件夹</li>
+                <li>如需查看下载的文件，请打开电脑的"下载"文件夹</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
